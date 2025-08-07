@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Activity 8 String Length Analyzer", "Activity 8 String Length Analyzer.csproj", "{C9D1CF32-1865-4E23-90F1-1F8F1E555D83}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C9D1CF32-1865-4E23-90F1-1F8F1E555D83}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C9D1CF32-1865-4E23-90F1-1F8F1E555D83}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C9D1CF32-1865-4E23-90F1-1F8F1E555D83}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C9D1CF32-1865-4E23-90F1-1F8F1E555D83}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D6A3F23F-19CE-41F2-A75D-63736EAA03F4}
+	EndGlobalSection
+EndGlobal
